@@ -1,0 +1,58 @@
+# Arquivos executáveis
+*.exe
+*.out
+*.app
+
+# Arquivos objeto
+*.o
+*.obj
+
+# Arquivos de biblioteca
+*.a
+*.lib
+
+# Arquivos de debug
+*.pdb
+*.ilk
+
+# Arquivos temporários do compilador
+*.tmp
+*.temp
+
+# Arquivos de sistema
+.DS_Store
+Thumbs.db
+
+# Arquivos do Visual Studio
+*.vcxproj*
+*.sln
+*.suo
+*.user
+*.opensdf
+*.sdf
+Debug/
+Release/
+x64/
+.vs/
+
+# Arquivos do Code::Blocks
+*.depend
+*.layout
+*.cbp
+
+# Arquivos do Dev-C++
+*.dev
+
+# Arquivos de backup
+*~
+*.bak
+*.swp
+*.swo
+
+# Arquivos de log
+*.log
+
+# Diretórios de build
+build/
+bin/
+obj/
